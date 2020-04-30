@@ -53,3 +53,5 @@ production:
   hub: [http://127.0.0.1, http://127.0.0.1]
 
 ```
+
+项目 `README.md` 中也有 `boss` 的例子，可以结合起来一起理解。
