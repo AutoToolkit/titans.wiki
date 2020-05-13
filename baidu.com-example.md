@@ -40,3 +40,5 @@ python entry.py --type=common --name=common
 ```
 然后我们就可以观察到整个浏览器自动化的流程了。
 
+
+![](https://github.com/dmf-code/titans/blob/master/docs/gif/baidu.gif?raw=true)
